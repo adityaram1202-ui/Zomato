@@ -1,0 +1,34 @@
+<!-- FEATURE CARDS -->
+<div class="features">
+
+  <!-- VEG -->
+  <div class="feature-card veg">
+    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c" alt="veg food">
+
+    <div class="text">
+      <h3>Vegetarian</h3>
+      <p>Healthy & premium meals</p>
+    </div>
+  </div>
+
+  <!-- NON VEG -->
+  <div class="feature-card nonveg">
+    <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" alt="non veg food">
+
+    <div class="text">
+      <h3>Non-Veg</h3>
+      <p>Authentic & rich flavors</p>
+    </div>
+  </div>
+
+  <!-- DRINKS -->
+  <div class="feature-card drinks">
+    <img src="https://images.unsplash.com/photo-1497534446932-c925b458314e" alt="drinks">
+
+    <div class="text">
+      <h3>Drinks</h3>
+      <p>Refreshing beverages</p>
+    </div>
+  </div>
+
+</div>
